@@ -1,7 +1,7 @@
 # Fridge-Rated: Kale, Cheese, Emergency Cake
 
 Entry for the make.fun competition
-[Your Fridge Writes Your Dating Profile](https://make.fun/c/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d).
+[Your Fridge Writes Your Dating Profile](https://make.fun/bounty/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d).
 
 ![competition](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d.svg)
 ![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-writes-your-dating-855b2c2d/rohanajesika/fridge-dating-profile-855b2c2d/rank.svg)
